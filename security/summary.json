@@ -1,5 +1,5 @@
 {
- "generated_at": 1795459895,
+ "generated_at": 1796067451,
  "repos": [
   {
    "repo": "7daysOfCode",
@@ -984,6 +984,20 @@
    },
    "semgrep": {
     "WARNING": 4
+   }
+  },
+  {
+   "repo": "trilha-sec",
+   "trivy": {
+    "vulnerabilities": {},
+    "secrets": {
+     "MEDIUM": 1
+    },
+    "misconfigurations": {}
+   },
+   "semgrep": {
+    "ERROR": 1,
+    "WARNING": 2
    }
   },
   {
