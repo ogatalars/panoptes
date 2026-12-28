@@ -1,5 +1,5 @@
 {
- "generated_at": 1797868235,
+ "generated_at": 1798477467,
  "repos": [
   {
    "repo": "7daysOfCode",
@@ -32,9 +32,9 @@
    "repo": "Bin2Decimal",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 72,
+     "MEDIUM": 78,
      "LOW": 22,
-     "HIGH": 91,
+     "HIGH": 94,
      "CRITICAL": 8
     },
     "secrets": {},
@@ -171,9 +171,9 @@
    "repo": "ReactCalculator",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 77,
+     "MEDIUM": 82,
      "LOW": 22,
-     "HIGH": 93,
+     "HIGH": 96,
      "CRITICAL": 7
     },
     "secrets": {},
@@ -185,9 +185,9 @@
    "repo": "Simple_costs",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 73,
+     "MEDIUM": 79,
      "LOW": 22,
-     "HIGH": 91,
+     "HIGH": 94,
      "CRITICAL": 8
     },
     "secrets": {},
@@ -226,9 +226,9 @@
    "repo": "TranslationApp",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 95,
+     "MEDIUM": 101,
      "LOW": 23,
-     "HIGH": 107,
+     "HIGH": 110,
      "CRITICAL": 8
     },
     "secrets": {},
@@ -240,9 +240,9 @@
    "repo": "TranslationPage",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 76,
+     "MEDIUM": 81,
      "LOW": 22,
-     "HIGH": 93,
+     "HIGH": 96,
      "CRITICAL": 7
     },
     "secrets": {},
@@ -386,9 +386,9 @@
    "repo": "curso_react_otavio_miranda",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 146,
+     "MEDIUM": 158,
      "LOW": 44,
-     "HIGH": 198,
+     "HIGH": 204,
      "CRITICAL": 17
     },
     "secrets": {},
@@ -437,8 +437,8 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 24,
-     "MEDIUM": 90,
-     "HIGH": 110,
+     "MEDIUM": 96,
+     "HIGH": 113,
      "CRITICAL": 7
     },
     "secrets": {},
@@ -451,8 +451,8 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 23,
-     "HIGH": 108,
-     "MEDIUM": 88,
+     "HIGH": 112,
+     "MEDIUM": 95,
      "CRITICAL": 7
     },
     "secrets": {},
@@ -504,8 +504,8 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 30,
-     "MEDIUM": 78,
-     "HIGH": 119,
+     "MEDIUM": 85,
+     "HIGH": 122,
      "CRITICAL": 17
     },
     "secrets": {},
@@ -528,11 +528,11 @@
    "repo": "github-slideshow",
    "trivy": {
     "vulnerabilities": {
-     "HIGH": 29,
-     "MEDIUM": 38,
-     "LOW": 22,
+     "HIGH": 31,
+     "MEDIUM": 37,
+     "LOW": 20,
      "CRITICAL": 4,
-     "UNKNOWN": 2
+     "UNKNOWN": 1
     },
     "secrets": {},
     "misconfigurations": {}
@@ -544,7 +544,7 @@
    "trivy": {
     "vulnerabilities": {
      "MEDIUM": 3,
-     "HIGH": 3
+     "HIGH": 4
     },
     "secrets": {},
     "misconfigurations": {
@@ -579,10 +579,10 @@
    "repo": "illiad",
    "trivy": {
     "vulnerabilities": {
-     "HIGH": 76,
-     "MEDIUM": 70,
+     "HIGH": 78,
+     "MEDIUM": 72,
      "LOW": 27,
-     "CRITICAL": 10
+     "CRITICAL": 11
     },
     "secrets": {},
     "misconfigurations": {
@@ -602,8 +602,8 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 22,
-     "MEDIUM": 73,
-     "HIGH": 105,
+     "MEDIUM": 79,
+     "HIGH": 108,
      "CRITICAL": 9
     },
     "secrets": {},
@@ -677,8 +677,8 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 23,
-     "MEDIUM": 78,
-     "HIGH": 95,
+     "MEDIUM": 83,
+     "HIGH": 98,
      "CRITICAL": 6
     },
     "secrets": {},
@@ -797,9 +797,9 @@
    "repo": "pomodoroReact",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 77,
+     "MEDIUM": 82,
      "LOW": 22,
-     "HIGH": 93,
+     "HIGH": 96,
      "CRITICAL": 7
     },
     "secrets": {},
@@ -812,7 +812,7 @@
    "trivy": {
     "vulnerabilities": {
      "HIGH": 34,
-     "MEDIUM": 40,
+     "MEDIUM": 41,
      "LOW": 5,
      "CRITICAL": 5
     },
@@ -828,7 +828,7 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 20,
-     "MEDIUM": 68,
+     "MEDIUM": 65,
      "HIGH": 136,
      "CRITICAL": 8
     },
@@ -853,7 +853,7 @@
    "repo": "projeto_integrador_dont_pad_clone",
    "trivy": {
     "vulnerabilities": {
-     "HIGH": 70,
+     "HIGH": 72,
      "MEDIUM": 58,
      "LOW": 5,
      "CRITICAL": 5
@@ -899,9 +899,9 @@
    "repo": "reactBootCamp",
    "trivy": {
     "vulnerabilities": {
-     "MEDIUM": 317,
+     "MEDIUM": 342,
      "LOW": 98,
-     "HIGH": 463,
+     "HIGH": 474,
      "CRITICAL": 64
     },
     "secrets": {},
@@ -916,8 +916,8 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 132,
-     "MEDIUM": 440,
-     "HIGH": 620,
+     "MEDIUM": 476,
+     "HIGH": 638,
      "CRITICAL": 54
     },
     "secrets": {},
@@ -939,9 +939,9 @@
    "trivy": {
     "vulnerabilities": {
      "LOW": 1318,
-     "MEDIUM": 4033,
+     "MEDIUM": 4328,
      "CRITICAL": 1020,
-     "HIGH": 5456
+     "HIGH": 5540
     },
     "secrets": {},
     "misconfigurations": {}
